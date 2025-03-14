@@ -13,7 +13,5 @@ public class Main {
         servicio.agregarEmpleado(empleado2);
 
         servicio.listarEmpleados();
-
-
     }
 }
